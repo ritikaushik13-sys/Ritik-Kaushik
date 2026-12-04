@@ -27,7 +27,7 @@
 
 ## Connect With Me
 
-- LinkedIn :# Hi, I am Ayush Singh!
+- LinkedIn :# Hi, I am Ritik Kaushik!
 
 ## About Me
 
